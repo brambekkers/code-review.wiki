@@ -2,12 +2,12 @@ Welcome to the code-review wiki!
 
 These are our todos:
 
-- Make team information mandatory (for example as a first step)
+1. Make team information mandatory (for example as a first step)
   - A page before the category pages
-- Explanations of what is good and recommended on the score
+2. Explanations of what is good and recommended on the score
   - On options make custom messages on score options, per type of question: not implemented can be good or bad depending the question
   - Add the option of not implemented
-- Review question that should be booleans
+3. Review question that should be booleans
   - For example: sonar qube checks
 - Reduce clicks to answer a question
 - Group questions that address the same topic
