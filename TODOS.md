@@ -1,5 +1,7 @@
 Welcome to the code-review wiki!
 
+[Project](https://github.com/users/marcosmiani/projects/1/views/1)
+
 These are our todos:
 
 1. Make team information mandatory (for example as a first step)
